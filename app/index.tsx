@@ -15,7 +15,7 @@ function App() {
           <MeuCampoTexto title="Senha" placeholder="Digite sua senha"/>
         </View>
         <View style={styleView.viewBtn}>
-          <MeuBotao></MeuBotao>
+          <MeuBotao text='Entrar'></MeuBotao>
         </View>
       </View>
     </>

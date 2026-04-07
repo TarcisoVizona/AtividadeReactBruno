@@ -1,14 +1,15 @@
 import React from "react";
 import { Pressable, Text, StyleSheet } from "react-native";
 
+type btn = {
+    text: string
+}
 
-const MeuBotao = () => {
+const MeuBotao = ({text}: btn ) => {
     return (
         <Pressable style={estilo.button}>
-            <Text style={estilo.text}>Entrar</Text>
-        </Pressable>
-
-        
+            <Text style={estilo.text}>{text}</Text>
+        </Pressable>        
     )
 };
 
